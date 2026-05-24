@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playlist</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Comic+Neue:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+      <!-- LEFT SIDE -->
+      <div class="left-side">
+        <h1>Playlist</h1>
+        <p>Songs that remind me of you</p>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="right-side">
+        <!-- Hidden radios -->
+        <input type="radio" name="slider" id="item-1" checked />
+        <input type="radio" name="slider" id="item-2" />
+        <input type="radio" name="slider" id="item-3" />
+        <input type="radio" name="slider" id="item-4" />
+        <input type="radio" name="slider" id="item-5" />
+
+        <!-- CARDS -->
+        <div class="cards">
+          <label class="card" for="item-1" id="song-1">
+            <img src="img/Girl_2.jpg" alt="perfect" />
+          </label>
+          <label class="card" for="item-2" id="song-2">
+            <img src="img/Giril_1.jpg" alt="Rewrite the Stars" />
+          </label>
+          <label class="card" for="item-3" id="song-3">
+            <img src="img/Girl_4.jpg" alt="wanna be yours" />
+          </label>
+          <label class="card" for="item-4" id="song-4">
+            <img src="img/Girl_3.jpg" alt="dandelions" />
+          </label>
+          <label class="card" for="item-5" id="song-5">
+            <img src="img/Girl.jpg" alt="About You" />
+          </label>
+        </div>
+
+        <!-- PLAYER -->
+        <div class="player">
+          <div class="song-info active" id="song-info-1" data-audio="audio/Perfect.mp3">
+            <div class="title">perfect</div>
+            <div class="song-details">
+              <span class="artist">Ed Sheeran</span>
+              <span class="duration">4:16</span>
+            </div>
+          </div>
+
+          <div class="song-info" id="song-info-2" data-audio="audio/Rewrite_The_Stars.mp3">
+            <div class="title">Rewrite the Stars</div>
+            <div class="song-details">
+              <span class="artist">James arthur,anne-marie</span>
+              <span class="duration">4:20</span>
+            </div>
+          </div>
+
+          <div class="song-info" id="song-info-3" data-audio="audio/Wanna_be_yours.mp3">
+            <div class="title">I Wanna be Yours</div>
+            <div class="song-details">
+              <span class="artist">Artic monkeys</span>
+              <span class="duration">3:32</span>
+            </div>
+          </div>
+
+          <div class="song-info" id="song-info-4" data-audio="audio/Dandelions.mp3">
+            <div class="title">Dandelions</div>
+            <div class="song-details">
+              <span class="artist">Ruth B.</span>
+              <span class="duration">3:59</span>
+            </div>
+          </div>
+
+          <div class="song-info" id="song-info-5" data-audio="audio/About_You.mp3">
+            <div class="title">About You</div>
+            <div class="song-details">
+              <span class="artist">The 1975</span>
+              <span class="duration">5:27</span>
+            </div>
+          </div>
+
+          <!-- AUDIO ELEMENT -->
+          <audio id="audio-player" preload="auto"></audio>
+
+          <!-- PLAYER CONTROLS -->
+          <div class="controls">
+            <button id="prev">◁</button>
+            <button id="pause">▐▐</button>
+            <button id="next">▷</button>
+          </div>
+
+          <!-- EXTRA CONTROLS -->
+          <div class="extra-controls">
+            <button id="favorite" class="favorite-btn">♡</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="notificationModal">
+      <div class="modal-content" id="modalContent">
+        <h2>Someone sent you a playlist</h2>
+        <p>Hey, it’s for you. I hope you listen to it.</p>
+        <button class="modal-close" onclick="closeModal()">Open Playlist</button>
+      </div>
+    </div>
+
+    <script src="scrpt.js"></script>
+  </body>
+</html>
